@@ -1,0 +1,42 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://your-backend-server.onrender.com/api/:path*"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://your-backend-server.onrender.com/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "https://your-backend-server.onrender.com/robots.txt"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://your-backend-server.onrender.com/uploads/:path*"
+    },
+    {
+      "source": "/blog",
+      "destination": "https://your-backend-server.onrender.com/blog"
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "https://your-backend-server.onrender.com/blog/:path*"
+    },
+    {
+      "source": "/fitness/:path*",
+      "destination": "https://your-backend-server.onrender.com/fitness/:path*"
+    },
+    {
+      "source": "/:slug(emi-calculator|loan-calculator|home-loan-calculator|car-loan-calculator|personal-loan-calculator|loan-comparison-calculator|sip-calculator|sip-return-calculator|lumpsum-calculator|swp-calculator|cagr-calculator|investment-calculator|fd-calculator|rd-calculator|simple-interest-calculator|compound-interest-calculator|salary-calculator|take-home-salary-calculator|gst-calculator|gst-inclusive-exclusive-calculator|income-tax-calculator|retirement-calculator|inflation-calculator|ppf-calculator|xirr-calculator|npv-calculator|future-value-calculator|present-value-calculator|interest-rate-calculator|loan-eligibility-calculator|debt-to-income-ratio-calculator|home-loan-eligibility-calculator|nps-calculator|gratuity-calculator|step-up-sip-calculator|roi-calculator|car-loan-emi-calculator|education-loan-calculator|gold-loan-calculator|mortgage-calculator|hra-calculator|epf-calculator|loan-prepayment-calculator|home-loan-prepayment-calculator|percentage-calculator|age-calculator|bmi-calculator|scientific-calculator|gpa-calculator|date-calculator|time-calculator)",
+      "destination": "https://your-backend-server.onrender.com/:slug"
+    },
+    {
+      "source": "/:path*",
+      "destination": "/index.html"
+    }
+  ]
+}

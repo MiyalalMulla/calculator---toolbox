@@ -1,0 +1,22 @@
+{
+  "name": "toolbox-root",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "ToolBox - Free Online Calculators, Converters & Useful Tools",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server",
+    "client": "npm run dev --prefix client",
+    "server": "npm run start --prefix server",
+    "dev": "concurrently \"npm run client\" \"npm run server\"",
+    "build:client": "npm run build --prefix client",
+    "build": "npm run build:client",
+    "start": "npm run start --prefix server",
+    "test": "node shared/tests/run-tests.js && node tests/seo/rawHtml.test.js && node tests/blog.test.js"
+  },
+  "devDependencies": {
+    "bcryptjs": "^3.0.3",
+    "concurrently": "^8.2.2",
+    "mongoose": "^9.9.3"
+  }
+}

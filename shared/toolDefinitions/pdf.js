@@ -1,0 +1,80 @@
+export const pdfTools = [
+  {
+    id: "pdf-merge",
+    slug: "pdf-merge",
+    name: "PDF Merge",
+    category: "pdf",
+    description: "Combine multiple PDF documents into a single PDF file securely in your browser.",
+    searchTerms: ["pdf merge", "combine pdf", "join pdf", "merge documents", "pdf compiler"],
+    seoTitle: "PDF Merge — Combine PDF Files Online | ToolBox",
+    seoDescription: "Merge PDF files in your browser. Fast, 100% private, files are processed locally on your machine and never uploaded to a server.",
+    customComponent: "PDFMerge",
+    educationalContent: [{ title: "Secure Browser-Side PDF Merging", paragraphs: ["Our PDF Merge tool operates entirely on your device using client-side JavaScript. This guarantees that your private documents are never sent across the network to external servers, protecting sensitive records from unauthorized access."] }],
+    faqs: [{ question: "Is there a file size limit?", answer: "The limits are determined by your browser's RAM (typically up to 100MB works smoothly). We recommend uploading up to 15-20 files at once." }]
+  },
+  {
+    id: "pdf-split",
+    slug: "pdf-split",
+    name: "PDF Split",
+    category: "pdf",
+    description: "Extract specific pages or page ranges from your PDF document.",
+    searchTerms: ["pdf split", "extract pdf pages", "divide pdf", "pdf separator"],
+    seoTitle: "PDF Split — Extract Pages from PDF | ToolBox",
+    seoDescription: "Split PDF files online by specifying page ranges. Processed client-side for maximum privacy and safety.",
+    customComponent: "PDFSplit",
+    educationalContent: [],
+    faqs: []
+  },
+  {
+    id: "pdf-compress",
+    slug: "pdf-compress",
+    name: "PDF Compress",
+    category: "pdf",
+    description: "Reduce the file size of PDF documents by adjusting image quality and dimensions.",
+    searchTerms: ["pdf compress", "shrink pdf", "reduce pdf size", "pdf optimizer"],
+    seoTitle: "PDF Compress — Reduce PDF File Size | ToolBox",
+    seoDescription: "Compress PDF documents without losing text quality. Adjust settings client-side with complete privacy.",
+    customComponent: "PDFCompress",
+    educationalContent: [],
+    faqs: []
+  },
+  {
+    id: "pdf-to-jpg",
+    slug: "pdf-to-jpg",
+    name: "PDF → JPG Converter",
+    category: "pdf",
+    description: "Convert pages of a PDF document into high-quality JPG images locally.",
+    searchTerms: ["pdf to jpg", "pdf to image", "pdf to jpeg", "extract images from pdf"],
+    seoTitle: "PDF to JPG Converter — Convert PDF Pages to Images | ToolBox",
+    seoDescription: "Convert PDF pages to JPG images in seconds. High-resolution canvas rendering performed entirely inside your browser.",
+    customComponent: "PDFToJPG",
+    educationalContent: [],
+    faqs: []
+  },
+  {
+    id: "jpg-to-pdf",
+    slug: "jpg-to-pdf",
+    name: "JPG → PDF Converter",
+    category: "pdf",
+    description: "Convert JPG, PNG, and WebP images into a single PDF document in your browser.",
+    searchTerms: ["jpg to pdf", "image to pdf", "convert images to pdf", "pdf photo compiler"],
+    seoTitle: "JPG to PDF Converter — Convert Photos to PDF | ToolBox",
+    seoDescription: "Convert JPG, PNG, and other images to a PDF file. Arrange photo sequences and compile files securely client-side.",
+    customComponent: "JPGToPDF",
+    educationalContent: [],
+    faqs: []
+  },
+  {
+    id: "pdf-rotate",
+    slug: "pdf-rotate",
+    name: "PDF Rotate",
+    category: "pdf",
+    description: "Rotate pages of a PDF document by 90, 180, or 270 degrees and download the rotated file.",
+    searchTerms: ["pdf rotate", "rotate pages", "turn pdf", "pdf orientation"],
+    seoTitle: "PDF Rotate — Rotate PDF Pages Online | ToolBox",
+    seoDescription: "Rotate individual pages or entire PDF files. View live page previews and download rotated files securely.",
+    customComponent: "PDFRotate",
+    educationalContent: [],
+    faqs: []
+  }
+];
